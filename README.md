@@ -19,8 +19,6 @@ mmd diagram.mmd --png out.png --svg out.svg --scale 3
 
 The SVG carries its theme as `--pele-*` CSS variables on the root element, so it renders the same in any browser. The PNG comes from [resvg](https://github.com/linebender/resvg), which doesn't support CSS variables, so the CLI resolves them before rasterizing.
 
-For an interactive canvas where you can drag shapes around, use [tldraw-mermaid](https://github.com/ava-silver/tldraw-mermaid).
-
 ## Install
 
 ```bash
